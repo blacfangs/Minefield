@@ -192,7 +192,7 @@ minefield/
 
 ## Compatibility and troubleshooting
 
-Developed and tested on Ubuntu 24.04. macOS and the BSDs are untested and may need different feature-test macros in the Makefile.
+Developed and tested on Ubuntu 24.04(Linux Mint). macOS and the BSDs are untested and may need different feature-test macros in the Makefile.
 
 | Symptom | Cause and fix |
 |:--|:--|
